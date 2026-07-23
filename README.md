@@ -41,8 +41,6 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad Nacional Tecno
 <p>
   <img src="https://skillicons.dev/icons?i=androidstudio,firebase&theme=dark" alt="Android Studio y Firebase" />
   <img src="https://img.shields.io/badge/Room-Android_Architecture-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Room" />
-  <img src="https://img.shields.io/badge/Material_Design-757575?style=flat-square&logo=materialdesign&logoColor=white" alt="Material Design" />
-  <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
 </p>
 
 **Datos e inteligencia artificial**
