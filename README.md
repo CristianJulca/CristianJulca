@@ -1,5 +1,3 @@
-<!-- Perfil de GitHub de Cristian Julca: las URL marcadas como editables se pueden completar más adelante. -->
-
 <p align="center">
   <img src="./assets/banner.svg" alt="Cristian Julca — Ingeniería de Sistemas" width="100%" />
 </p>
