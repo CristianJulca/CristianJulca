@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Cristian Julca — Ingeniería de Sistemas</title>
+  <desc id="desc">Banner tecnológico en tonos azul y morado.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07152e"/>
+      <stop offset="52%" stop-color="#142b62"/>
+      <stop offset="100%" stop-color="#482278"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="10%" r="78%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#glow)"/>
+  <g fill="none" stroke="#a78bfa" stroke-opacity=".24">
+    <path d="M0 219C147 143 219 314 365 207S594 163 727 222s242-64 473-20"/>
+    <path d="M0 242c176-91 263 36 411-40s218-72 356-4 226-19 433-99"/>
+  </g>
+  <g fill="#dbeafe" fill-opacity=".75">
+    <circle cx="900" cy="76" r="4"/><circle cx="970" cy="118" r="3"/><circle cx="1040" cy="64" r="5"/><circle cx="1102" cy="144" r="3"/>
+  </g>
+  <text x="74" y="112" fill="#60a5fa" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="3">PORTAFOLIO · LIMA, PERÚ</text>
+  <text x="72" y="170" fill="#ede9fe" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Cristian Julca</text>
+  <text x="76" y="211" fill="#a5b4fc" font-family="Segoe UI, Arial, sans-serif" font-size="24">Ingeniería de Sistemas · Construyendo soluciones con datos y software</text>
+</svg>
